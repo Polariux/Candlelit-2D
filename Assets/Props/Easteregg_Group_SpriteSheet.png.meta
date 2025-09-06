@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 67701573c5323f143916b0e38ac74e19
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6446096318133377033
+    second: Easteregg_Group_SpriteSheet_01.0_0
+  - first:
+      213: 5447559695296732162
+    second: Easteregg_Group_SpriteSheet_01.0_1
+  - first:
+      213: -4022526386438536118
+    second: Easteregg_Group_SpriteSheet_01.0_2
+  - first:
+      213: 3720200646944316085
+    second: Easteregg_Group_SpriteSheet_01.0_3
+  - first:
+      213: -1150017550647037554
+    second: Easteregg_Group_SpriteSheet_01.0_4
+  - first:
+      213: 3089223242359397911
+    second: Easteregg_Group_SpriteSheet_01.0_5
+  - first:
+      213: -4161623313681386133
+    second: Easteregg_Group_SpriteSheet_01.0_6
+  - first:
+      213: -5389768475156671380
+    second: Easteregg_Group_SpriteSheet_01.0_7
+  - first:
+      213: -7997988284305843092
+    second: Easteregg_Group_SpriteSheet_01.0_8
+  - first:
+      213: 1774206465657341842
+    second: Easteregg_Group_SpriteSheet_01.0_9
+  - first:
+      213: 6462355173667612392
+    second: Easteregg_Group_SpriteSheet_01.0_10
+  - first:
+      213: -8419922862938933168
+    second: Easteregg_Group_SpriteSheet_01.0_11
+  - first:
+      213: -3596009163414165994
+    second: Easteregg_Group_SpriteSheet_01.0_12
+  - first:
+      213: 7807729893922727847
+    second: Easteregg_Group_SpriteSheet_01.0_13
+  - first:
+      213: 3353416031989020240
+    second: Easteregg_Group_SpriteSheet_01.0_14
+  - first:
+      213: -3222812096545237053
+    second: Easteregg_Group_SpriteSheet_01.0_15
+  - first:
+      213: -84626644300550512
+    second: Easteregg_Group_SpriteSheet_01.0_16
+  - first:
+      213: -4502519813831516666
+    second: Easteregg_Group_SpriteSheet_01.0_17
+  - first:
+      213: 1500832916688311486
+    second: Easteregg_Group_SpriteSheet_01.0_18
+  - first:
+      213: -5166254526240777584
+    second: Easteregg_Group_SpriteSheet_01.0_19
+  - first:
+      213: 3600409617730710314
+    second: Easteregg_Group_SpriteSheet_01.0_20
+  - first:
+      213: 7440658637311012118
+    second: Easteregg_Group_SpriteSheet_01.0_21
+  - first:
+      213: 1451825681247457521
+    second: Easteregg_Group_SpriteSheet_01.0_22
+  - first:
+      213: -5154261218854452551
+    second: Easteregg_Group_SpriteSheet_01.0_23
+  - first:
+      213: -7947723397334061674
+    second: Easteregg_Group_SpriteSheet_01.0_24
+  - first:
+      213: -482186639804458408
+    second: Easteregg_Group_SpriteSheet_01.0_25
+  - first:
+      213: 1340876570483710046
+    second: Easteregg_Group_SpriteSheet_01.0_26
+  - first:
+      213: -8332160022251838210
+    second: Easteregg_Group_SpriteSheet_01.0_27
+  - first:
+      213: 7559331545909122957
+    second: Easteregg_Group_SpriteSheet_01.0_28
+  - first:
+      213: -1175072206785402829
+    second: Easteregg_Group_SpriteSheet_01.0_29
+  - first:
+      213: -1945863445558603670
+    second: Easteregg_Group_SpriteSheet_01.0_30
+  - first:
+      213: 205626948324393384
+    second: Easteregg_Group_SpriteSheet_01.0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 192128ce285799747958bf9696aa37d8
+      internalID: -1863664483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 448
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 872d65e8b95646a46936c39ec66a8865
+      internalID: -691390703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35335c82392605948a6180ab6f340d85
+      internalID: 991208890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f0389c6f9851e4ca58a729b7139413
+      internalID: -1575287087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 384
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee832ab02d2114842b372b5a127f7478
+      internalID: 1806561967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b43917222666299448954dcaebcb0bcf
+      internalID: 167280343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 384
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd5a34d29b4edb48b837028a709f5ab
+      internalID: -598443099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b274de866babfb346995e0e33f8120e5
+      internalID: 827670596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4540803816f41f4081a5e1133896cc7
+      internalID: -544213927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 320
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ef2bbe5ac047c4c9769a9c5914a5e6
+      internalID: -695865042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78f9423c8ab0cf45bd74cb15e943165
+      internalID: 1648553969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a15cc83a9b4c74a9e3e5a3a602566a
+      internalID: 889482139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17fcf87a7097b8b4cb0cd4894972598f
+      internalID: -1519753374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94bb1112f147a3c41a14c9829bfdf93e
+      internalID: 1479520414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e321656676ebf749adf415584f93956
+      internalID: 500539605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af83d1ff660ed24fb49baa37b3ca2ba
+      internalID: -1535837253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62d15ebfb5ff26d4f98e9c18a5a35775
+      internalID: -1315501812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a354a7a42974e48ba5e00e54216884
+      internalID: -1902899558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51f7fa784b45d88488b64e493a01a8ad
+      internalID: -1709699850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281927417afcc9043b89f3e652e9d4ca
+      internalID: -513020409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2151c456eb7326444b932e6022110e4d
+      internalID: 833912082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7964476adb2ee7c42abc1003f3b62a96
+      internalID: -2092633805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3769c6ac4def64f4089ef9e46fb66b3f
+      internalID: 1678033165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de52c6772fb0c094a83a19aa0efc44b2
+      internalID: 1630664657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77579d12e7f690f49b07a35556af0481
+      internalID: 1490480845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5a7a57dcce57974ca7b67e6771c7245
+      internalID: -910670315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86b79168fcc65fb47aa3ccfba2682b40
+      internalID: -792266778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f42638b1dfb6014587c7c184b39ba95
+      internalID: -571221338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7394eeb982ea7b4ca73ce4bfc4920ac
+      internalID: -1297358330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aee61c7f91d04b4796d136194a3e902
+      internalID: 1266871786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08310a7b212dd8b4b99a3c1a74041605
+      internalID: -1382288902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Easteregg_Group_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a73f2a81e707fc447922e087ec3b43a5
+      internalID: -1218998143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5af0c164159e6364884ca34bca1f264f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Easteregg_Group_SpriteSheet_0: -1863664483
+      Easteregg_Group_SpriteSheet_1: -691390703
+      Easteregg_Group_SpriteSheet_10: 1648553969
+      Easteregg_Group_SpriteSheet_11: 889482139
+      Easteregg_Group_SpriteSheet_12: -1519753374
+      Easteregg_Group_SpriteSheet_13: 1479520414
+      Easteregg_Group_SpriteSheet_14: 500539605
+      Easteregg_Group_SpriteSheet_15: -1535837253
+      Easteregg_Group_SpriteSheet_16: -1315501812
+      Easteregg_Group_SpriteSheet_17: -1902899558
+      Easteregg_Group_SpriteSheet_18: -1709699850
+      Easteregg_Group_SpriteSheet_19: -513020409
+      Easteregg_Group_SpriteSheet_2: 991208890
+      Easteregg_Group_SpriteSheet_20: 833912082
+      Easteregg_Group_SpriteSheet_21: -2092633805
+      Easteregg_Group_SpriteSheet_22: 1678033165
+      Easteregg_Group_SpriteSheet_23: 1630664657
+      Easteregg_Group_SpriteSheet_24: 1490480845
+      Easteregg_Group_SpriteSheet_25: -910670315
+      Easteregg_Group_SpriteSheet_26: -792266778
+      Easteregg_Group_SpriteSheet_27: -571221338
+      Easteregg_Group_SpriteSheet_28: -1297358330
+      Easteregg_Group_SpriteSheet_29: 1266871786
+      Easteregg_Group_SpriteSheet_3: -1575287087
+      Easteregg_Group_SpriteSheet_30: -1382288902
+      Easteregg_Group_SpriteSheet_31: -1218998143
+      Easteregg_Group_SpriteSheet_4: 1806561967
+      Easteregg_Group_SpriteSheet_5: 167280343
+      Easteregg_Group_SpriteSheet_6: -598443099
+      Easteregg_Group_SpriteSheet_7: 827670596
+      Easteregg_Group_SpriteSheet_8: -544213927
+      Easteregg_Group_SpriteSheet_9: -695865042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

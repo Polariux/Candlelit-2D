@@ -1,0 +1,294 @@
+.button {
+    -unity-font-definition: url("project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&guid=c50ae19791388074099b4659d751fac4&type=3#CandleLit FontBig");
+    font-size: 24px;
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=-7473632752238867934&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_1");
+    background-size: 192px 64px;
+    background-color: rgba(75, 75, 75, 0);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    width: 192px;
+    height: 64px;
+    -unity-text-align: upper-left;
+    background-position-y: top 0;
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    left: 20px;
+}
+
+.button:active {
+    top: 6px;
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=-5706543779482598246&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_2");
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-y: top 0;
+    background-size: 192px 64px;
+    width: 192px;
+    height: 64px;
+    left: 20px;
+}
+
+.pause:hover {
+    background-image: url("project://database/Assets/UI/UI_esc_SpriteSheet_01.0.png?fileID=5841611795686389935&guid=72a874b16a690e64387feb4c823f209d&type=3#UI_esc_SpriteSheet_01.0_1");
+}
+
+.pause {
+    background-image: url("project://database/Assets/UI/UI_esc_SpriteSheet_01.0.png?fileID=-1491010850687265005&guid=72a874b16a690e64387feb4c823f209d&type=3#UI_esc_SpriteSheet_01.0_0");
+    -unity-font-definition: url("project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&guid=c50ae19791388074099b4659d751fac4&type=3#CandleLit FontBig");
+}
+
+.play {
+    -unity-font-definition: url("project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&guid=c50ae19791388074099b4659d751fac4&type=3#CandleLit FontBig");
+    font-size: 32px;
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=6170179383576529954&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_0");
+    background-size: 192px 64px;
+    background-color: rgba(75, 75, 75, 0);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    width: 192px;
+    height: 64px;
+    -unity-text-align: upper-left;
+    background-position-y: top 0;
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    left: 20px;
+}
+
+.play:active {
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=-6208964949881565487&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_9");
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-y: top 0;
+    background-size: 192px 64px;
+    width: 192px;
+    height: 64px;
+    top: 6px;
+    left: 20px;
+}
+
+.quit {
+    -unity-font-definition: url("project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&guid=c50ae19791388074099b4659d751fac4&type=3#CandleLit FontBig");
+    font-size: 32px;
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=-358089059433154106&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_5");
+    background-size: 192px 64px;
+    background-color: rgba(75, 75, 75, 0);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    width: 192px;
+    height: 64px;
+    -unity-text-align: upper-left;
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-y: top 0;
+    left: 20px;
+}
+
+.quit:active {
+    top: 8px;
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=-5195875464713262597&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_6");
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-y: top 0;
+    background-size: 192px 64px;
+    width: 192px;
+    height: 64px;
+    left: 20px;
+}
+
+.flame {
+    background-color: rgba(255, 255, 255, 0);
+    background-image: none;
+    width: 100%;
+    height: 100%;
+    left: -14px;
+    top: -10px;
+}
+
+.flame:hover {
+    background-color: rgba(209, 209, 209, 0);
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-image: url("project://database/Assets/UI/MainMenu/flamma%202,0-Sheet.png?fileID=3953527487323138052&guid=650a072ff2c7c084295eae4dfde2a313&type=3#flamma 2,0-Sheet_0");
+    -unity-background-scale-mode: scale-to-fit;
+    background-position-y: center 0;
+    background-position-x: left 12px;
+    background-size: 20px 30px;
+    width: 192px;
+    height: 64px;
+}
+
+.flame:active {
+    background-color: rgba(209, 209, 209, 0);
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-image: url("project://database/Assets/UI/MainMenu/flamma%202,0-Sheet.png?fileID=3953527487323138052&guid=650a072ff2c7c084295eae4dfde2a313&type=3#flamma 2,0-Sheet_0");
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-y: center 0;
+    background-position-x: left 12px;
+    background-size: 20px 30px;
+    width: 192px;
+    height: 64px;
+}
+
+.flame2 {
+    background-color: rgba(255, 255, 255, 0);
+    background-image: none;
+    width: 100%;
+    height: 100%;
+    left: -14px;
+    top: -10px;
+}
+
+.flame2:hover {
+    background-color: rgba(209, 209, 209, 0);
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-image: url("project://database/Assets/UI/MainMenu/flamma%202,0-Sheet.png?fileID=-5153679182560015015&guid=650a072ff2c7c084295eae4dfde2a313&type=3#flamma 2,0-Sheet_1");
+    -unity-background-scale-mode: scale-to-fit;
+    background-position-y: center 0;
+    background-position-x: left 12px;
+    background-size: 20px 30px;
+    width: 192px;
+    height: 64px;
+}
+
+.flame2:active {
+    background-color: rgba(209, 209, 209, 0);
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-image: url("project://database/Assets/UI/MainMenu/flamma%202,0-Sheet.png?fileID=-5153679182560015015&guid=650a072ff2c7c084295eae4dfde2a313&type=3#flamma 2,0-Sheet_1");
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-y: center 0;
+    background-position-x: left 12px;
+    background-size: 20px 30px;
+    width: 192px;
+    height: 64px;
+}
+
+.options {
+    -unity-font-definition: url("project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&guid=c50ae19791388074099b4659d751fac4&type=3#CandleLit FontBig");
+    font-size: 32px;
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=-7473632752238867934&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_1");
+    background-size: 192px 64px;
+    background-color: rgba(75, 75, 75, 0);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    width: 192px;
+    height: 64px;
+    -unity-text-align: upper-left;
+    background-position-y: top 0;
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    left: 20px;
+}
+
+.options:active {
+    top: 6px;
+    background-image: url("project://database/Assets/UI/MainMenu/knapp%20sprite%20sheet.png?fileID=-5706543779482598246&guid=09ad5568c4d56bb428416579813c951e&type=3#knapp sprite sheet_2");
+    background-position-x: left 0;
+    -unity-background-scale-mode: scale-and-crop;
+    background-position-y: top 0;
+    background-size: 192px 64px;
+    width: 192px;
+    height: 64px;
+    left: 20px;
+}
+
+.timerflame1 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=-7604514335969344066&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_0");
+}
+
+.timerflame2 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=3101375860344301426&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_1");
+}
+
+.timerflame3 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=2501994608702655488&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_2");
+}
+
+.timerflame4 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=-5518395927564228014&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_3");
+}
+
+.sprintflame1 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=3551005879623496550&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_4");
+}
+
+.sprintflame2 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=2888604567964733542&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_5");
+}
+
+.sprintflame3 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=-1480373406427869093&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_6");
+}
+
+.sprintflame4 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=-4298579664140727079&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_7");
+}
+
+.crouchflame1 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=-7416023509204596755&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_8");
+}
+
+.crouchflame2 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=5010479678439966845&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_9");
+}
+
+.crouchflame3 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=1607158560341307195&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_10");
+}
+
+.crouchflame4 {
+    position: absolute;
+    flex-grow: 1;
+    width: 64px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/CandleBarFlame_SpriteSheet.png?fileID=2136551707904175203&guid=6401be84ac7510047987455ac761e65a&type=3#CandleBarFlame_SpriteSheet_11");
+}

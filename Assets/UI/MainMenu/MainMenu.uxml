@@ -1,0 +1,37 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Stylesheet.uss?fileID=7433441132597879392&amp;guid=8dff68e7147e6794e8be911d9c0c961e&amp;type=3#Stylesheet" />
+    <ui:VisualElement name="Background" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Background/Background_Indoors_Wall.png?fileID=21300000&amp;guid=158caca2bef519843aa55ca7c2343002&amp;type=3#Background_Indoors_Wall&quot;); background-repeat: repeat repeat; -unity-background-scale-mode: scale-and-crop;">
+        <ui:VisualElement name="MainMenu" enabled="true" style="flex-grow: 1; align-items: center; justify-content: center; -unity-background-image-tint-color: rgb(176, 176, 176); flex-direction: column; background-image: none; background-size: 1920px 1080px; -unity-background-scale-mode: scale-and-crop; background-color: rgba(58, 58, 58, 0); visibility: visible; overflow: visible; position: absolute; flex-basis: auto; top: 0; left: 0; bottom: 0; right: 0;">
+            <ui:VisualElement name="Title" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI/MainMenu/C%20titel.png?fileID=2800000&amp;guid=ef6d3189de24b664e974d80422ca5c42&amp;type=3#C titel&quot;); -unity-background-scale-mode: stretch-to-fill; max-width: none; max-height: none; min-width: auto; min-height: auto; background-size: 512px 96px; top: 10%; position: absolute; width: 50%; height: 25%;" />
+            <ui:Button text="     Play" name="Play" class="play" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&amp;guid=c50ae19791388074099b4659d751fac4&amp;type=3#CandleLit FontBig&quot;);">
+                <ui:VisualElement name="PlayFlame" class="flame" />
+            </ui:Button>
+            <ui:Button text="     Practice" name="Practice" class="play">
+                <ui:VisualElement name="PracticeFlame" class="flame" />
+            </ui:Button>
+            <ui:Button text="    Options" name="Options" class="options">
+                <ui:VisualElement name="OptionsFlame" class="flame" />
+            </ui:Button>
+            <ui:Button text="     Credits" name="Credits" class="play">
+                <ui:VisualElement name="CreditsFlame" class="flame" />
+            </ui:Button>
+            <ui:Button text="     Quit" name="Quit" class="quit">
+                <ui:VisualElement name="QuitFlame" class="flame" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="LevelSelect" style="flex-grow: 1; visibility: hidden; display: flex; align-items: center; justify-content: center; position: relative;">
+            <ui:Label text="Level Select" name="LevelLabel" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&amp;guid=c50ae19791388074099b4659d751fac4&amp;type=3#CandleLit FontBig&quot;); font-size: 96px;" />
+            <ui:Button text="Back" parse-escape-sequences="false" name="LevelBack" class="button" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; flex-shrink: 0; flex-direction: column; flex-grow: 0;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="OptionsMenu" style="flex-grow: 1; visibility: hidden; display: flex; align-items: center; justify-content: center; position: absolute; left: 0; bottom: 0; right: 0; top: 0;">
+            <ui:VisualElement name="VisualElement" style="justify-content: center; width: 40%; -unity-text-outline-color: rgba(0, 0, 0, 0); color: rgb(255, 255, 255); -unity-text-outline-width: 1px;">
+                <ui:Slider label="Music                             " high-value="1" value="100" name="MusicSlider" fill="true" low-value="0.0001" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&amp;guid=c50ae19791388074099b4659d751fac4&amp;type=3#CandleLit FontBig&quot;); font-size: 32px; flex-direction: column; border-bottom-width: 50px;" />
+                <ui:Slider label="Sound Effects" high-value="1" value="100" name="SFXSlider" fill="true" low-value="0.0001" style="font-size: 32px; flex-direction: column; border-bottom-width: 50px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&amp;guid=c50ae19791388074099b4659d751fac4&amp;type=3#CandleLit FontBig&quot;);" />
+            </ui:VisualElement>
+            <ui:VisualElement name="NavigationButtons" style="flex-direction: row;">
+                <ui:Button text="Save" parse-escape-sequences="false" name="OptionsSave" class="options" />
+                <ui:Button text="Cancel" parse-escape-sequences="false" name="OptionsCancel" class="quit" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

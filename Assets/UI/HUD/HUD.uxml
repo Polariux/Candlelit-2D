@@ -1,0 +1,34 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Stylesheet.uss?fileID=7433441132597879392&amp;guid=8dff68e7147e6794e8be911d9c0c961e&amp;type=3#Stylesheet" />
+    <engine:Button name="PauseButton" parse-escape-sequences="false" class="pause" style="-unity-background-scale-mode: scale-and-crop; background-size: 128px 64px; background-color: rgba(188, 188, 188, 0); border-left-color: rgba(149, 149, 149, 0); border-right-color: rgba(149, 149, 149, 0); border-top-color: rgba(149, 149, 149, 0); border-bottom-color: rgba(149, 149, 149, 0); width: 128px; height: 64px;" />
+    <engine:VisualElement name="PauseMenu" enabled="true" style="flex-grow: 1; align-items: center; justify-content: center;">
+        <engine:VisualElement name="PauseMain" style="flex-grow: 1; position: absolute; visibility: hidden; width: 30%; align-items: center; height: 60%; background-color: rgba(50, 50, 50, 0.78); justify-content: center; border-top-right-radius: 5%; border-bottom-right-radius: 5%; border-bottom-left-radius: 5%; border-top-left-radius: 5%;">
+            <engine:Button text="Resume" name="Resume" class="button" />
+            <engine:Button text="Options" name="Options" class="button" />
+            <engine:Button text="Level Select" name="LevelSelect" class="button" />
+            <engine:Button text="Quit" name="Quit" class="button" />
+        </engine:VisualElement>
+        <engine:VisualElement name="PauseOptions" style="flex-grow: 1; position: absolute; width: 30%; visibility: hidden; height: 60%; justify-content: center; background-color: rgba(50, 50, 50, 0.78); border-top-right-radius: 5%; border-bottom-right-radius: 5%; border-bottom-left-radius: 5%; border-top-left-radius: 5%;">
+            <engine:VisualElement name="Sliders" style="flex-grow: 1; justify-content: flex-end;">
+                <engine:Slider label="Music" value="1" high-value="1" name="MusicSlider" low-value="0.0001" fill="true" style="flex-direction: column; -unity-font-definition: url(&quot;project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&amp;guid=c50ae19791388074099b4659d751fac4&amp;type=3#CandleLit FontBig&quot;); font-size: 32px; border-bottom-width: 50px;" />
+                <engine:Slider label="Sound Effects" value="1" high-value="1" name="SFXSlider" low-value="0.0001" fill="true" style="flex-direction: column; font-size: 32px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/CandleLit%20FontBig.ttf?fileID=12800000&amp;guid=c50ae19791388074099b4659d751fac4&amp;type=3#CandleLit FontBig&quot;); border-bottom-width: 50px;" />
+            </engine:VisualElement>
+            <engine:VisualElement name="OptionsNavigation" style="flex-grow: 1; flex-direction: row; justify-content: center; align-items: center;">
+                <engine:Button text="Save" name="Save" class="options" />
+                <engine:Button text="Cancel" name="Cancel" class="quit" />
+            </engine:VisualElement>
+        </engine:VisualElement>
+    </engine:VisualElement>
+    <engine:VisualElement name="CandleHolder" style="flex-grow: 1; position: absolute; left: 2%; bottom: 20%; width: 64px; height: 449px;">
+        <engine:VisualElement name="Flame" class="timerflame1" style="flex-grow: 1; width: 64px; height: 128px; position: absolute; top: auto; flex-direction: column;" />
+        <engine:VisualElement name="CandleTimer" style="width: 64px; height: 320px; position: absolute; left: 0; top: auto; overflow: hidden; bottom: 0;">
+            <engine:VisualElement name="CandleMiddle" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI/HealthBar_Bar.png?fileID=2800000&amp;guid=a6e21213385afe747a45ba55cbb28ac3&amp;type=3#HealthBar_Bar&quot;); position: absolute; height: 320px; width: 64px;" />
+            <engine:VisualElement name="CandleTop" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI/HealthBar_Top.png?fileID=2800000&amp;guid=e31cea1f31a9e4949b6c6c8f3a1e16d2&amp;type=3#HealthBar_Top&quot;); position: absolute; width: 64px; height: 64px;" />
+            <engine:VisualElement name="CandleBot" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI/HealthBar_Bottom.png?fileID=2800000&amp;guid=20336fc1e623bec469c808c43ea0b87b&amp;type=3#HealthBar_Bottom&quot;); -unity-background-scale-mode: stretch-to-fill; position: absolute; width: 64px; height: 64px; bottom: 0;" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+    <engine:VisualElement name="Collectibles" style="flex-grow: 1; position: absolute; right: 0; top: 0; flex-direction: row; width: 200px; height: 200px;">
+        <engine:VisualElement name="Icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Props/JulBock%201.png?fileID=2800000&amp;guid=432331d82ea52414e901c963236b2ff9&amp;type=3#JulBock 1&quot;); width: 64px; height: 64px; -unity-background-scale-mode: scale-to-fit; -unity-text-align: upper-left;" />
+        <engine:Label text="Label" name="Count" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/CandleLit%20Font%20test%203.ttf?fileID=12800000&amp;guid=c1ee6a80763800045a44dacb96a31eb0&amp;type=3#CandleLit Font test 3&quot;); font-size: 100px; -unity-text-outline-color: rgb(0, 0, 0); -unity-text-outline-width: 1px; color: rgb(255, 255, 255); width: 128px;" />
+    </engine:VisualElement>
+</engine:UXML>

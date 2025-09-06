@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: f33eb40db51d51143a7c980e2c0a9bc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2419421740476550293
+    second: Boss_Fire_SpriteSheet_01.0_0
+  - first:
+      213: 6656242612423426770
+    second: Boss_Fire_SpriteSheet_01.0_1
+  - first:
+      213: -8911697539631624432
+    second: Boss_Fire_SpriteSheet_01.0_2
+  - first:
+      213: 7319559714678836450
+    second: Boss_Fire_SpriteSheet_01.0_3
+  - first:
+      213: -7173631717871160929
+    second: Boss_Fire_SpriteSheet_01.0_4
+  - first:
+      213: -6848877428951083761
+    second: Boss_Fire_SpriteSheet_01.0_5
+  - first:
+      213: -8371275521657077256
+    second: Boss_Fire_SpriteSheet_01.0_6
+  - first:
+      213: 5672363251060136932
+    second: Boss_Fire_SpriteSheet_01.0_7
+  - first:
+      213: 1767177668212136726
+    second: Boss_Fire_SpriteSheet_01.0_8
+  - first:
+      213: 6448301803119093027
+    second: Boss_Fire_SpriteSheet_01.0_9
+  - first:
+      213: 3904342522857288583
+    second: Boss_Fire_SpriteSheet_01.0_10
+  - first:
+      213: 7329835381214939223
+    second: Boss_Fire_SpriteSheet_01.0_11
+  - first:
+      213: 676892996773902365
+    second: Boss_Fire_SpriteSheet_01.0_12
+  - first:
+      213: -7414324581015958398
+    second: Boss_Fire_SpriteSheet_01.0_13
+  - first:
+      213: 7867294219910473934
+    second: Boss_Fire_SpriteSheet_01.0_14
+  - first:
+      213: 3999473258357765780
+    second: Boss_Fire_SpriteSheet_01.0_15
+  - first:
+      213: 4086831813761017722
+    second: Boss_Fire_SpriteSheet_01.0_16
+  - first:
+      213: 6919607824446866598
+    second: Boss_Fire_SpriteSheet_01.0_17
+  - first:
+      213: 8351428143762477786
+    second: Boss_Fire_SpriteSheet_01.0_18
+  - first:
+      213: -1433877864873310673
+    second: Boss_Fire_SpriteSheet_01.0_19
+  - first:
+      213: 2352206891616903054
+    second: Boss_Fire_SpriteSheet_01.0_20
+  - first:
+      213: -5390644389600566067
+    second: Boss_Fire_SpriteSheet_01.0_21
+  - first:
+      213: -3732738601499889368
+    second: Boss_Fire_SpriteSheet_01.0_22
+  - first:
+      213: 1090688059572417564
+    second: Boss_Fire_SpriteSheet_01.0_23
+  - first:
+      213: 3138858624333267903
+    second: Boss_Fire_SpriteSheet_01.0_24
+  - first:
+      213: -949797619148815287
+    second: Boss_Fire_SpriteSheet_01.0_25
+  - first:
+      213: -7076501431237206482
+    second: Boss_Fire_SpriteSheet_01.0_26
+  - first:
+      213: 6342715726262742210
+    second: Boss_Fire_SpriteSheet_01.0_27
+  - first:
+      213: -5598017476238336053
+    second: Boss_Fire_SpriteSheet_01.0_28
+  - first:
+      213: 7450271577525861883
+    second: Boss_Fire_SpriteSheet_01.0_29
+  - first:
+      213: -2288078486071058915
+    second: Boss_Fire_SpriteSheet_01.0_30
+  - first:
+      213: -1966119621475475496
+    second: Boss_Fire_SpriteSheet_01.0_31
+  - first:
+      213: 1958194847600154517
+    second: Boss_Fire_SpriteSheet_01.0_32
+  - first:
+      213: -8827245939390883429
+    second: Boss_Fire_SpriteSheet_01.0_33
+  - first:
+      213: 6857648004333143505
+    second: Boss_Fire_SpriteSheet_01.0_34
+  - first:
+      213: -1397316962771414742
+    second: Boss_Fire_SpriteSheet_01.0_35
+  - first:
+      213: -493569283340182724
+    second: Boss_Fire_SpriteSheet_01.0_36
+  - first:
+      213: -6908154952516238578
+    second: Boss_Fire_SpriteSheet_01.0_37
+  - first:
+      213: 4630150347836697481
+    second: Boss_Fire_SpriteSheet_01.0_38
+  - first:
+      213: 763039049127476855
+    second: Boss_Fire_SpriteSheet_01.0_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63b905eebc7c6ed0800000000000000
+      internalID: -2419421740476550293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 512
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d20154c369bf5c50800000000000000
+      internalID: 6656242612423426770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fc88ccd4a435480800000000000000
+      internalID: -8911697539631624432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec01b1a7cc449560800000000000000
+      internalID: 7319559714678836450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9170dac5f3227c90800000000000000
+      internalID: -7173631717871160929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_5
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f051e29e346e3f0a0800000000000000
+      internalID: -6848877428951083761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f105b6144143db80800000000000000
+      internalID: -8371275521657077256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb5b68c25848be40800000000000000
+      internalID: 5672363251060136932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Fire_SpriteSheet_01.0_8
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b99c0f9b6468810800000000000000
+      internalID: 1767177668212136726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e8c071a6bb63c4f469182a9313041244
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Fire_SpriteSheet_01.0_0: -2419421740476550293
+      Boss_Fire_SpriteSheet_01.0_1: 6656242612423426770
+      Boss_Fire_SpriteSheet_01.0_2: -8911697539631624432
+      Boss_Fire_SpriteSheet_01.0_3: 7319559714678836450
+      Boss_Fire_SpriteSheet_01.0_4: -7173631717871160929
+      Boss_Fire_SpriteSheet_01.0_5: -6848877428951083761
+      Boss_Fire_SpriteSheet_01.0_6: -8371275521657077256
+      Boss_Fire_SpriteSheet_01.0_7: 5672363251060136932
+      Boss_Fire_SpriteSheet_01.0_8: 1767177668212136726
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
